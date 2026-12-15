@@ -45,7 +45,7 @@
   entry.addEventListener('close', () => {form.reset();one('#ticket-sports').textContent='';});
   function syncLabels(){
     const coach = form.elements.role.value === 'Coach';
-    title.textContent = coach ? 'Coach a weekend' : 'Get updates';
+    title.textContent = coach ? 'Coach a tournament' : 'Get updates';
     send.textContent = !live ? 'Preview request' : coach ? 'Get coaching updates' : 'Join the interest list';
   }
   controls.forEach(r => r.addEventListener('change', syncLabels));
