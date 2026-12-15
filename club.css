@@ -197,3 +197,11 @@ dialog .button{width:100%;font-size:1.125rem}
   .submit-card{flex-direction:column;align-items:stretch;gap:1rem;padding:1.1rem 1rem}
   .submit-card .button{width:100%;font-size:1.125rem}
 }
+/* Longer hero kicker: wrap it within the dark left side of the hero. */
+.intro .kicker{max-width:32em;align-items:flex-start}
+.intro .kicker:before{margin-top:.55em;flex-shrink:0}
+@media (max-width:1200px){.intro .kicker{max-width:26em}}
+@media (max-width:1050px){.intro .kicker{max-width:21em}}
+@media (max-width:900px){.intro .kicker{max-width:32vw}}
+@media (max-width:720px){.intro .kicker{max-width:none}}
+.intro .ages{margin-top:.3em}
