@@ -191,7 +191,7 @@ dialog .button{width:100%;font-size:1.125rem}
 }
 
 /* Soccer launch additions */
-.intro p{max-width:30em}
+@media (min-width:901px){.intro p{max-width:30em}}
 .event{border-top:3px solid var(--ink);padding-top:1.5rem;max-width:62rem}
 .event-title{display:flex;align-items:center;gap:.8rem}
 .event-title svg{width:2.4rem;height:2.4rem;flex-shrink:0;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;fill:none}
@@ -218,7 +218,6 @@ footer .privacy{max-width:26rem}
 footer .privacy summary{justify-content:flex-end;text-decoration:underline;font-weight:600}
 footer .privacy p{font-size:.95rem;line-height:1.45;margin-top:.6rem}
 @media (max-width:900px){
-  .intro p{max-width:min(30em,92vw)}
   .how .steps{grid-template-columns:1fr}
   .closing{grid-template-columns:1fr}
   footer{flex-wrap:wrap;align-items:flex-start}
@@ -232,8 +231,6 @@ footer .privacy p{font-size:.95rem;line-height:1.45;margin-top:.6rem}
   footer .privacy summary{justify-content:flex-start}
 }
 
-/* Soccer-only hero art */
-.hero-art img{position:absolute;inset:0;width:100%;height:100%;top:0;right:auto;object-fit:cover;object-position:60% 12%}
 .mint .kicker:before{background:var(--ink)}
 #interest-form .help{margin-bottom:1rem}
 
