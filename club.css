@@ -105,19 +105,19 @@ dialog p{margin-bottom:1em;font-size:1.05rem}
 .close{position:absolute;right:.75rem;top:.55rem;font-size:2rem;line-height:1;width:2.75rem;height:2.75rem}
 fieldset{padding:0;border:0;min-width:0;margin-bottom:1.15rem}
 legend,.field{display:block;font-size:1rem;font-weight:700;padding:0;margin-bottom:.4rem;line-height:1.4}
-legend small{font-size:.875rem;font-weight:400;color:#544f49;margin-left:.4rem}
+legend small,.field small{font-size:.875rem;font-weight:400;color:#544f49;margin-left:.4rem}
 .choices{display:flex;gap:.38rem;flex-wrap:wrap}
 .choices label{position:relative;flex:auto;border-radius:4px}
 .choices input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0;width:100%;height:100%}
 .choices span{display:flex;justify-content:center;align-items:center;min-height:2.9rem;padding:.55rem .6rem;border:1px solid #898477;border-radius:4px;font-size:1rem}
 .choices input:checked + span{border-color:var(--ink);background:var(--mint);box-shadow:0 0 0 1px inset var(--ink)}
 .choices input:focus-visible{outline:0}
-#email,select{display:block;width:100%;padding:.76em .8em;font-size:1rem;border:1px solid #79756b;background:#fffdf7;border-radius:4px;margin-bottom:1rem}
+dialog input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select{display:block;width:100%;padding:.76em .8em;font-size:1rem;border:1px solid #79756b;background:#fffdf7;border-radius:4px;margin-bottom:1rem}
 select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#141414 50%),linear-gradient(135deg,#141414 50%,transparent 50%);background-position:calc(100% - 21px) 50%,calc(100% - 15px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:2.5rem}
 dialog .button{width:100%;font-size:1.125rem}
 .help,.preview,#err{font-size:.91rem;line-height:1.4}
-#err{color:#891e02;font-weight:600}
-#err:empty{display:none}
+#err,#submit-err{color:#891e02;font-weight:600}
+#err:empty,#submit-err:empty{display:none}
 .preview{padding:.75rem;background:#ece2cd}
 .ticket{background:var(--ink);color:var(--paper);padding:1.5rem;margin:1rem 0 1.5rem;display:grid;gap:.6rem;border-radius:5px}
 .ticket div{color:var(--mint);font:1.25rem Anton,Impact,sans-serif;display:flex;align-items:center;gap:.5rem;padding-bottom:.8rem;border-bottom:1px solid #eee5;margin-bottom:.35rem}
@@ -188,4 +188,12 @@ dialog .button{width:100%;font-size:1.125rem}
 }
 @media(prefers-reduced-motion:reduce){
   :root{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}
+}
+.submit-card{display:flex;align-items:center;justify-content:space-between;gap:2rem;margin-top:clamp(1.25rem,2.2vw,2rem);padding:clamp(1.1rem,1.8vw,1.6rem) .9rem;border:2px solid var(--ink);border-radius:6px}
+.submit-card h3{font-size:clamp(1.2rem,1.92vw,2.25rem);letter-spacing:-.023em;margin-bottom:.25em}
+.submit-card p{font-size:clamp(1.0625rem,1.32vw,1.5rem);line-height:1.48;max-width:57ch;letter-spacing:-.01em}
+.submit-card .button{flex-shrink:0}
+@media (max-width:720px){
+  .submit-card{flex-direction:column;align-items:stretch;gap:1rem;padding:1.1rem 1rem}
+  .submit-card .button{width:100%;font-size:1.125rem}
 }

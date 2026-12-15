@@ -73,6 +73,10 @@
           <div class="brief"><div><h3>Baseball in Brooklyn</h3><p>Have room for a tournament between games? When a date opens, check the age cutoff, field size and equipment list. We’ll ask about positions when we put together the roster.</p></div><a href="#join" data-join="Baseball" data-place="Brooklyn" class="button dark">Get baseball updates</a></div>
         </details>
       </div>
+      <div class="submit-card">
+        <div><h3>Have a tournament in mind?</h3><p>Tell us about a tournament you’d like a Double Agents team for.</p></div>
+        <a class="button dark" href="#submit-tournament" data-submit-tournament>Submit a tournament</a>
+      </div>
     </div>
   </section>
   <section id="how" class="how shell" aria-labelledby="howtitle">
@@ -101,13 +105,14 @@
         <details><summary>Can my child stay on their current team?<i></i></summary><p>Yes. Choose an open tournament and check your regular team’s guest-player rules. We’ll share any tournament eligibility requirements before you sign up.</p></details>
         <details><summary>How much does a tournament cost?<i></i></summary><p>Each tournament will have one listed fee. The price will appear with the event details before you commit. Joining the interest list is free.</p></details>
         <details><summary>Can my child play more than one sport?<i></i></summary><p>Yes. Pick as many sports as you like on the interest form. Each tournament is a separate commitment.</p></details>
+        <details><summary>What if a team doesn’t come together?<i></i></summary><p>If we don’t play, you don’t pay. You’re only charged once the roster is set and the team is entered in the tournament.</p></details>
         <details><summary>Where will games take place?<i></i></summary><p>We’re starting in Brooklyn and Manhattan. Select either borough or both to hear when locations and dates are confirmed.</p></details>
         <details><summary>Does joining the list reserve a spot?<i></i></summary><p>No. It tells us which sports and neighborhoods you’re interested in. A parent or guardian can register for a specific event once it opens.</p></details>
       </div>
     </div>
   </section>
   <section class="closing shell" id="join" aria-labelledby="jointitle">
-    <div><div class="kicker">Brooklyn <b>/</b> Manhattan</div><h2 class="display" id="jointitle">Get the first call.</h2></div>
+    <div><h2 class="display" id="jointitle">Get the first call.</h2></div>
     <a class="button" href="#join" data-join>Join the interest list</a>
     <noscript><p>Please enable JavaScript to open the interest form.</p></noscript>
   </section>
@@ -133,8 +138,8 @@
       <label><input type="checkbox" name="sports" value="Basketball"><span>Basketball</span></label>
       <label><input type="checkbox" name="sports" value="Baseball"><span>Baseball</span></label>
     </div></fieldset>
-    <label class="field" for="area">Location</label>
-    <select name="area" id="area"><option value="Both">Brooklyn and Manhattan</option><option>Brooklyn</option><option>Manhattan</option></select>
+    <label class="field" for="area">City / area <small>Optional</small></label>
+    <input id="area" name="area" type="text" autocomplete="address-level2" maxlength="80" placeholder="City or area">
     <label class="field" for="email">Your email</label>
     <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
     <p class="help">For adults only. We’ll use your email for the updates you select. No child’s information is needed.</p>
@@ -145,6 +150,41 @@
   <div id="confirmation" hidden tabindex="-1">
     <div class="ticket"><div><svg aria-hidden="true"><use href="#mask"/></svg>DOUBLE AGENTS</div><span id="ticket-role"></span><strong id="ticket-sports"></strong><span id="ticket-place"></span></div>
     <p id="confirmation-text" role="status"></p>
+    <button type="button" class="button dark" data-close>Done</button>
+  </div>
+</dialog>
+<dialog id="submit-dialog" aria-labelledby="submit-title">
+  <button type="button" class="close" aria-label="Close form" data-close>×</button>
+  <div class="kicker">Double Agents</div>
+  <h2 class="display" id="submit-title">Submit a tournament</h2>
+  <form method="post" data-netlify="true" netlify-honeypot="organization-url" id="submit-form">
+    <input type="hidden" name="form-name" value="double-agents-tournament">
+    <label hidden>Leave this field empty<input type="text" name="organization-url" tabindex="-1" autocomplete="off"></label>
+    <label class="field" for="t-name">Tournament name</label>
+    <input id="t-name" name="tournament" type="text" maxlength="120" required>
+    <fieldset><legend>Sport</legend><div class="choices">
+      <label><input type="radio" name="sport" value="Soccer"><span>Soccer</span></label>
+      <label><input type="radio" name="sport" value="Basketball"><span>Basketball</span></label>
+      <label><input type="radio" name="sport" value="Baseball"><span>Baseball</span></label>
+    </div></fieldset>
+    <label class="field" for="t-dates">Dates <small>Optional</small></label>
+    <input id="t-dates" name="dates" type="text" maxlength="80" placeholder="For example, March 14 to 15">
+    <label class="field" for="t-location">Location <small>Optional</small></label>
+    <input id="t-location" name="location" type="text" maxlength="120" placeholder="City or venue">
+    <label class="field" for="t-age">Age group <small>Optional</small></label>
+    <input id="t-age" name="age" type="text" maxlength="40" placeholder="For example, 10U">
+    <label class="field" for="t-link">Tournament link <small>Optional</small></label>
+    <input id="t-link" name="link" type="url" maxlength="300" placeholder="https://">
+    <label class="field" for="t-email">Parent or guardian email</label>
+    <input id="t-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+    <p class="help">For adults only. Please don’t include a child’s name or other details.</p>
+    <p id="submit-preview-note" hidden class="preview">Preview only. You can review a sample request here. Nothing will be sent or saved.</p>
+    <p role="alert" id="submit-err"></p>
+    <button class="button dark" type="submit">Submit a tournament</button>
+  </form>
+  <div id="submit-confirmation" hidden tabindex="-1">
+    <div class="ticket"><div><svg aria-hidden="true"><use href="#mask"/></svg>DOUBLE AGENTS</div><span>Tournament suggestion</span><strong id="submit-ticket-name"></strong><span id="submit-ticket-detail"></span></div>
+    <p id="submit-confirmation-text" role="status"></p>
     <button type="button" class="button dark" data-close>Done</button>
   </div>
 </dialog>
