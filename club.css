@@ -236,3 +236,14 @@ footer .privacy p{font-size:.95rem;line-height:1.45;margin-top:.6rem}
 .hero-art img{position:absolute;inset:0;width:100%;height:100%;top:0;right:auto;object-fit:cover;object-position:60% 12%}
 .mint .kicker:before{background:var(--ink)}
 #interest-form .help{margin-bottom:1rem}
+
+/* Sample age groups */
+.ages{margin:1.5rem 0 0}
+.ages h4{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#454238;margin:0 0 .7rem}
+.ages ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;max-width:36rem}
+.ages li{border:2px solid var(--ink);border-radius:5px;padding:.8rem .5rem;text-align:center;background:var(--mint);display:flex;flex-direction:column;gap:.15rem}
+.ages li strong{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(1.8rem,2.6vw,3rem);line-height:1;letter-spacing:-.01em}
+.ages li span{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#2d2a24}
+.ages p{margin:.8rem 0 0;font-size:clamp(1rem,1.15vw,1.25rem);line-height:1.4;max-width:36rem}
+.event .ages+.notice{margin-top:1.25rem}
+@media (max-width:420px){.ages ul{gap:.5rem}.ages li{padding:.7rem .25rem}}
