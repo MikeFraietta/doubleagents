@@ -200,6 +200,5 @@ dialog .button{width:100%;font-size:1.125rem}
 /* Hero age label under the CTA. */
 .intro .ages{margin-top:.9em;font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-weight:600;font-size:clamp(.875rem,1.015vw,1.15rem);letter-spacing:.18em;color:var(--mint)}
 @media (max-width:720px){.intro .ages{text-align:center;margin-top:1em}}
-/* Subline breaks after "tournaments." only at tablet widths, where one line would run into the artwork. */
-.intro p br.tablet-break{display:none}
-@media (max-width:900px) and (min-width:721px){.intro p br.tablet-break{display:initial}.intro p br.tablet-break:after{content:none}}
+/* Hero subline stacks on two lines at every width. */
+@media (max-width:900px){.intro p br{display:initial}.intro p br:after{content:none}}
