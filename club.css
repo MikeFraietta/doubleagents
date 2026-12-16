@@ -202,3 +202,6 @@ dialog .button{width:100%;font-size:1.125rem}
 @media (max-width:720px){.intro .ages{text-align:center;margin-top:1em}}
 /* Hero subline stacks on two lines at every width. */
 @media (max-width:900px){.intro p br{display:initial}.intro p br:after{content:none}}
+
+.intro .tagline{margin-top:.55em;font-family:inherit;font-weight:500;font-size:clamp(1rem,1.15vw,1.3rem);letter-spacing:-.01em;line-height:1.35;color:var(--paper);max-width:26em}
+@media (max-width:720px){.intro .tagline{text-align:center;margin-inline:auto}}
