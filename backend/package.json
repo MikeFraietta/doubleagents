@@ -1,0 +1,20 @@
+{
+  "name": "doubleagents-signup",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "types": "wrangler types",
+    "db:migrate:local": "wrangler d1 migrations apply doubleagents-signup --local",
+    "db:seed:local": "wrangler d1 execute doubleagents-signup --local --file=./seed.sql",
+    "test": "node --test ./test/*.test.mjs",
+    "deploy:dry": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "wrangler": "^4.54.0"
+  },
+  "dependencies": {
+    "stripe": "^23.4.0"
+  }
+}

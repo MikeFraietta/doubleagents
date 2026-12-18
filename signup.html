@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tournament signup | Double Agents Athletic Club</title>
+  <meta name="description" content="Sign a player up for one Double Agents tournament. Your card is saved and not charged until the team forms.">
+  <meta name="theme-color" content="#0c0c0c">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="club.css">
+  <script defer src="signup-config.js"></script>
+  <script defer src="signup.js"></script>
+</head>
+<body class="page-paper" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="nav shell">
+    <a class="brand display" href="index.html" aria-label="Double Agents home"><svg aria-hidden="true" width="56" height="26" viewBox="0 0 80 34"><path fill="currentColor" fill-rule="evenodd" d="M40 12C24 5 11 -1 4 3C-3 8 4 32 20 32C27 32 34 27 40 24C46 27 53 32 60 32C76 32 83 8 76 3C69 -1 56 5 40 12ZM30 18C23 14 15 10 10 10C12 21 18 29 30 18ZM50 18C57 14 65 10 70 10C68 21 62 29 50 18Z"/></svg><span>Double Agents</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="refund-policy.html">Refund policy</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="shell page-main">
+  <div class="kicker">Tournament signup</div>
+  <h1 class="display page-title">Join a roster.</h1>
+  <p class="lede" id="event-summary">One tournament at a time. Your card is saved at signup and charged only if the team forms.</p>
+
+  <section class="guarantee" aria-labelledby="guarantee-title">
+    <h2 id="guarantee-title" class="display">If we don't play, you don't pay.</h2>
+    <p>We save a card at signup and charge nothing yet. If the team does not form, there is no charge. You can cancel for free any time before the roster is set.</p>
+  </section>
+
+  <form id="signup-form" novalidate>
+    <label class="field" for="event_id">Tournament</label>
+    <select id="event_id" name="event_id" required></select>
+
+    <label class="field" for="parent_name">Parent or guardian name</label>
+    <input id="parent_name" name="parent_name" type="text" autocomplete="name" maxlength="80" required>
+
+    <label class="field" for="parent_email">Parent email</label>
+    <input id="parent_email" name="parent_email" type="email" autocomplete="email" maxlength="254" required>
+
+    <label class="field" for="parent_phone">Parent phone</label>
+    <input id="parent_phone" name="parent_phone" type="tel" autocomplete="tel" maxlength="40" required>
+
+    <label class="field" for="player_first_name">Player first name</label>
+    <input id="player_first_name" name="player_first_name" type="text" maxlength="40" required>
+
+    <label class="field" for="player_birth_date">Player birth date <small>Needed for age group</small></label>
+    <input id="player_birth_date" name="player_birth_date" type="date" required>
+
+    <label class="field" for="jersey_size">Jersey size</label>
+    <select id="jersey_size" name="jersey_size" required>
+      <option value="">Choose a size</option>
+      <option>YS</option>
+      <option>YM</option>
+      <option>YL</option>
+      <option>YXL</option>
+      <option>AS</option>
+      <option>AM</option>
+      <option>AL</option>
+    </select>
+
+    <fieldset>
+      <legend>Experience level</legend>
+      <div class="choices">
+        <label><input type="radio" name="experience_level" value="travel" required><span>Travel</span></label>
+        <label><input type="radio" name="experience_level" value="strong_rec"><span>Strong rec</span></label>
+      </div>
+    </fieldset>
+
+    <label class="field" for="friend_request">Friend request <small>Optional</small></label>
+    <input id="friend_request" name="friend_request" type="text" maxlength="80" placeholder="A teammate first name, if you have one">
+
+    <label class="check">
+      <input type="checkbox" name="accepted_guarantee" required>
+      <span>I understand the no-risk guarantee: if we don't play, we don't pay.</span>
+    </label>
+    <label class="check">
+      <input type="checkbox" name="accepted_refund_policy" required>
+      <span>I have read and accept the <a href="refund-policy.html">refund policy</a>.</span>
+    </label>
+
+    <label hidden>Leave this field empty<input type="text" name="organization-url" tabindex="-1" autocomplete="off"></label>
+    <p id="preview-note" hidden class="preview">Preview only. You can review the form here. Nothing will be sent, saved, or charged.</p>
+    <p class="help">We ask only for the details on this form. No birth certificate or medical form is needed here. After you submit, Stripe will ask you to save a card. The card is not charged at signup.</p>
+    <p role="alert" id="err"></p>
+    <button class="button dark" type="submit">Save card and sign up</button>
+  </form>
+
+  <div id="preview-done" hidden tabindex="-1">
+    <div class="ticket">
+      <div>DOUBLE AGENTS</div>
+      <span>Request preview</span>
+      <strong id="preview-player"></strong>
+      <span id="preview-event"></span>
+    </div>
+    <p role="status">This is a preview. Nothing was submitted or saved.</p>
+    <a class="button dark" href="signup.html">Back to the form</a>
+  </div>
+</main>
+<footer class="shell">
+  <a class="brand display" href="index.html" aria-label="Double Agents home"><span>Double Agents</span></a>
+  <span>Double Agents Athletic Club · New York City</span>
+  <a class="link" href="refund-policy.html">Refund policy</a>
+</footer>
+</body>
+</html>

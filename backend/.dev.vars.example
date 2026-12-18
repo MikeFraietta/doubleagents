@@ -1,0 +1,11 @@
+# Copy to .dev.vars for local wrangler dev. Never commit real values.
+# TEST MODE ONLY. Use Stripe test keys (rk_test_ / sk_test_), never live keys.
+
+STRIPE_SECRET_KEY=rk_test_replace_me
+STRIPE_PUBLISHABLE_KEY=pk_test_replace_me
+STRIPE_WEBHOOK_SECRET=whsec_replace_me
+ADMIN_TOKEN=replace_with_a_long_random_token
+EMAIL_PROVIDER=stub
+BREVO_API_KEY=
+PUBLIC_SITE_URL=http://127.0.0.1:8080
+WORKER_PUBLIC_URL=http://127.0.0.1:8787
