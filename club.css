@@ -205,3 +205,26 @@ dialog .button{width:100%;font-size:1.125rem}
 
 .intro .tagline{margin-top:.55em;font-family:inherit;font-weight:500;font-size:clamp(1rem,1.15vw,1.3rem);letter-spacing:-.01em;line-height:1.35;color:var(--paper);max-width:26em}
 @media (max-width:720px){.intro .tagline{text-align:center;margin-inline:auto}}
+.page-paper{background:var(--paper);color:var(--ink)}
+.page-paper header{border-bottom:1px solid #cfc6b4}
+.page-paper .nav nav a:hover,.page-paper .link:hover{color:#206943}
+.page-main{padding-block:clamp(2rem,4vw,4rem) 4rem;max-width:46rem}
+.page-title{font-size:clamp(2.6rem,7vw,4.6rem);transform:skew(-10deg);transform-origin:bottom left;margin:.2em 0 .4em}
+.page-paper .kicker{color:var(--ink)}
+.page-paper .kicker:before{background:var(--ink)}
+.lede,.policy p,.page-main .help{font-size:1.08rem;line-height:1.5;max-width:62ch}
+.page-main form,.page-main .ticket{max-width:34rem}
+.page-main input:not([type=radio]):not([type=checkbox]):not([type=hidden]),.page-main select{display:block;width:100%;padding:.76em .8em;font-size:1rem;border:1px solid #79756b;background:#fffdf7;border-radius:4px;margin-bottom:1rem}
+.page-main .button{width:100%;max-width:34rem;font-size:1.125rem;margin-top:1rem}
+.page-main .help{margin:0 0 1rem}
+.policy p{margin:0 0 .85rem}
+.guarantee{background:var(--mint);color:var(--ink);padding:1.1rem 1.2rem;border-radius:6px;margin:1.4rem 0 1.6rem}
+.guarantee h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:.35em}
+.guarantee p{margin:0;max-width:54ch}
+.policy h2{font-size:1.35rem;margin:1.6rem 0 .45rem}
+.check{display:flex;gap:.7rem;align-items:flex-start;margin:0 0 1rem;font-size:1rem;line-height:1.4}
+.check input{margin-top:.25rem}
+.page-paper footer{border-top:1px solid #cfc6b4}
+.page-paper #err{color:#891e02;font-weight:600}
+.page-paper #err:empty{display:none}
+.page-paper .preview{padding:.75rem;background:#ece2cd;margin-bottom:1rem}

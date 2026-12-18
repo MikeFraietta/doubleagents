@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "doubleagents-signup",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-18",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.01 }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "doubleagents-signup",
+      // Replace this placeholder after `wrangler d1 create doubleagents-signup`.
+      // Local `wrangler dev` does not need a real remote id.
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "PUBLIC_SITE_URL": "https://doubleagents.nyc",
+    "WORKER_PUBLIC_URL": "https://doubleagents-signup.workers.dev",
+    "ALLOWED_ORIGINS": "https://doubleagents.nyc,https://www.doubleagents.nyc,http://127.0.0.1:8080,http://localhost:8080",
+    "EMAIL_PROVIDER": "stub",
+    "EMAIL_FROM": "Double Agents Athletic Club <signup@doubleagents.nyc>",
+    "STRIPE_API_VERSION": "2026-12-16.endive"
+  }
+}
